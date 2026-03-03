@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Remove Photopea Ads",
+  "description": "Removes the right-side ad panel from Photopea.",
+  "version": "1.0.0",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.photopea.com/*",
+        "https://photopea.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ],
+      "run_at": "document_start"
+    }
+  ]
+}

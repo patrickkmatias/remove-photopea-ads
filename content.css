@@ -1,0 +1,11 @@
+.pgAdWrapper,
+.adSpinner.ad-slot__label,
+[id^="div-gpt-ad-photopeacom"],
+[id*="google_ads_iframe_"],
+iframe[aria-label="Advertisement"],
+iframe[title="3rd party ad content"] {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
